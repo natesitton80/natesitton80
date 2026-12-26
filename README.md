@@ -11,7 +11,7 @@
 [![LinkedIn](https://skills.syvixor.com/api/icons?i=linkedin)](https://www.linkedin.com/in/nathan-s-79a30048)
 
 ## 🖥OSes
-![Fedora, Linux, Android, Windows](https://skills.syvixor.com/api/icons?i=fedora,linux,android,windows)
+![Fedora, Ubuntu, Linux, Android, Windows](https://skills.syvixor.com/api/icons?i=fedora,linux,android,windows)
 
 ## 💻Tech Stack
 ![.NET, C#, Dart, Flutter, Supabase, Postgres, HTML, CSS, JavaScript, TypeScript, AWS, Firebase, MongoDB, VS Code](https://skills.syvixor.com/api/icons?i=dotnet,csharp,dart,flutter,supabase,postgresql,html,css,js,ts,aws,firebase,mongodb,vscode)
