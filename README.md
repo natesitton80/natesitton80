@@ -4,6 +4,9 @@
 
 - 🌱 I’m currently learning Flutter, Dart, and Supabase/Postgres
 
+## 🚀In Development
+- **Meal Ticket**: an Android app that plans low-waste dinners for one *(private repo)*
+
 ## 🌐Socials
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/nathan-sitton-79a30048) 
 
